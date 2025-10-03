@@ -60,10 +60,10 @@ O projeto requer um dispositivo móvel real (iOS ou Android) para testar a funci
 
 ```bash
 # 1. Clone o repositório
-$ git clone [SEU_LINK_DO_REPOSITÓRIO]
+$ git clone https://github.com/gabrielcamargogsilva/Projeto-Colete-Orbe.git
 
 # 2. Acesse o diretório
-$ cd [NOME_DA_SUA_PASTA]
+$ cd Projeto-Colete-Orbe
 
 # 3. Instale as dependências
 $ npm install
